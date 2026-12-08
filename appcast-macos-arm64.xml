@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AweSun Remote Host</title>
+        <item>
+            <title>0.1.6</title>
+            <pubDate>Tue, 08 Dec 2026 12:31:48 +0800</pubDate>
+            <link>https://github.com/skyvense/AweSun-Recrafted/releases/tag/v0.1.6</link>
+            <sparkle:version>0.1.6</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/skyvense/AweSun-Recrafted/releases/download/v0.1.6/AweSun-Remote-Host-0.1.6-arm64-sparkle.dmg" length="11681062" type="application/octet-stream" sparkle:edSignature="83j1Do9EVP+X8bH0LIoS+ZZGbQ4TE3LCk78fHJD+9y/P/dTPAxXTu7ng6kBXJ6shfr1Oym+GOmg0sdaAdFyLAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: A21lrpCzNIug45nWFCSnEpNqmkrhRA7lY/eSU+gXsFhhcnEYKCuFoZ2iwi+nIgq6rqbK+hjTnvoyto/QdcOeBg==
+length: 1257
+-->

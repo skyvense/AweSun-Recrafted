@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AweSun Remote Host</title>
         <item>
-            <title>0.1.13</title>
-            <pubDate>Thu, 10 Dec 2026 16:41:47 +0800</pubDate>
-            <link>https://github.com/skyvense/AweSun-Recrafted/releases/tag/v0.1.13</link>
-            <sparkle:version>0.1.13</sparkle:version>
-            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+            <title>0.1.37</title>
+            <pubDate>Thu, 24 Dec 2026 11:26:15 +0800</pubDate>
+            <link>https://github.com/skyvense/AweSun-Recrafted/releases/tag/v0.1.37</link>
+            <sparkle:version>0.1.37</sparkle:version>
+            <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/skyvense/AweSun-Recrafted/releases/download/v0.1.13/AweSun-Remote-Host-0.1.13-arm64.dmg" length="11740135" type="application/octet-stream" sparkle:edSignature="9rHpfSP6fu/YNz9xwPcbUC8yFJTXZoRVi6wFJDoWzMVv1LIsR5azGi26MKo/aav/d5Hos7zqrTLl94bMTFoDCg=="></enclosure>
+            <enclosure url="https://github.com/skyvense/AweSun-Recrafted/releases/download/v0.1.37/AweSun-Remote-Host-0.1.37-arm64.dmg" length="11837254" type="application/octet-stream" sparkle:edSignature="TRorRo5j8KLFlRfJEVWB8kd7OgdJefPe+DlrMJWK9k67voDtBpLzIgXboWyvdPpcwws9HaWwDUfhoOZCfno2Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t2oOa11qqXAeLXD/OH+On1MAqiIlcuZjppExFGxoGFpXAas3rz5Vx+3cJt2f+pPUKoF6PmvnzK6iPlQGdaZeAA==
+edSignature: v6yJ4cSrPw3QUsNoLWUqbeyTvLuzojFH5wUJsp8/ygPFZPG4GhmgbrUB1/W1g6ahzG40zB7XrdPDmQNnXnKdBA==
 length: 1255
 -->

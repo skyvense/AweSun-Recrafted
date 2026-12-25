@@ -14,9 +14,11 @@ Once connected, open the remote desktop directly or start in **Workspace** to se
 
 | Host platform | Package | Get started |
 | --- | --- | --- |
-| Windows x64 | Portable ZIP | Extract it and run `awesun-rust.exe`. |
+| Windows 10/11 x64 | Portable ZIP | Extract it and run `awesun-rust.exe`. |
+| Windows 7 SP1 x64/x86 | Portable ZIP | Extract it and run `awesun-rust.exe`. Uses built-in GDI rendering; WebView2/SMS sign-in is unavailable. |
+| Windows XP x86 | Portable ZIP | Extract it and run `awesun-rust.exe`. Software H.264 uses static x264; WebView2/SMS sign-in, audio, camera, hardware encoding, and secure desktop are unavailable. |
 | macOS on Apple silicon | ARM64 DMG | Move the app to **Applications**, then grant Screen Recording and Accessibility. |
-| Linux x86-64 or ARM64 | DEB for Debian-based distributions | Install the `amd64` or `arm64` package with APT and open the app. |
+| Linux x86-64 or ARM64 | DEB, RPM, or Arch package | Install the matching architecture package; requires glibc 2.27 or newer. |
 
 1. Download the package for the computer you want to control and open **AweSun Remote Host**.
 2. On the controlling device, enter the host's **Access Code** in the standard Sunlogin viewer, or select the host from your device list if it is linked to your account.

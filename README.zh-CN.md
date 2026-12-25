@@ -14,9 +14,11 @@ AweSun Remote Host 是一款支持 Windows、macOS 和 Linux 的远程被控端�
 
 | 被控平台 | 安装包 | 上手方式 |
 | --- | --- | --- |
-| Windows x64 | 免安装 ZIP | 解压后运行 `awesun-rust.exe`。 |
+| Windows 10/11 x64 | 免安装 ZIP | 解压后运行 `awesun-rust.exe`。 |
+| Windows 7 SP1 x64/x86 | 免安装 ZIP | 解压后运行 `awesun-rust.exe`。使用内置 GDI 渲染，不提供 WebView2/SMS 登录。 |
+| Windows XP x86 | 免安装 ZIP | 解压后运行 `awesun-rust.exe`。软件 H.264 使用静态 x264，不提供 WebView2/SMS 登录、音频、摄像头、硬件编码和安全桌面。 |
 | Apple 芯片 Mac | ARM64 DMG | 把应用拖入**应用程序**，然后授予屏幕录制和辅助功能权限。 |
-| Linux x86-64 或 ARM64 | 适用于 Debian 系发行版的 DEB | 用 APT 安装 `amd64` 或 `arm64` 包，再从应用菜单打开。 |
+| Linux x86-64 或 ARM64 | DEB、RPM 或 Arch 安装包 | 安装对应架构的包，需要 glibc 2.27 及以上。 |
 
 1. 为需要远控的电脑下载对应安装包，打开 **AweSun Remote Host**。
 2. 在发起远控的设备上打开标准版向日葵主控，输入被控端的**快码（访问码）**。如果已绑定账号，也可以从设备列表选择主机。

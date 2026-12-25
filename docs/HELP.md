@@ -12,19 +12,41 @@ Open the ARM64 DMG on a Mac with Apple silicon. Drag **AweSun Remote Host** into
 
 ### Windows
 
-Extract the x64 ZIP to a folder and run `awesun-rust.exe`. Use **Get permissions** and approve the Windows prompt locally if you need to interact with applications running as administrator. Reconnect after the host restarts.
+Download the portable ZIP for your Windows version, extract it to a folder, and run `awesun-rust.exe`.
 
-### Debian-based Linux
+- **Windows 10/11 x64:** Use the x64 ZIP. Use **Get permissions** and approve the Windows prompt locally if you need to interact with applications running as administrator. Reconnect after the host restarts.
+- **Windows 7 SP1:** Use the x64 or x86 ZIP matching the system architecture. The package uses static CRT and built-in GDI rendering, so it requires no VC/UCRT runtime, OpenGL, or Mesa. WebView2/SMS sign-in is unavailable; account password sign-in and existing-device verification remain available.
+- **Windows XP x86:** Use the x86 ZIP. Software H.264 uses static x264. WebView2/SMS sign-in, audio, camera, hardware encoding, and secure desktop are unavailable.
 
-Open a terminal in the download directory. Run the command matching the host's architecture.
+### Linux
+
+Download the package matching the distribution and CPU architecture. Linux packages require glibc 2.27 or newer.
+
+**Debian / Ubuntu (DEB):** Open a terminal in the download directory and run the command matching the host's architecture.
 
 ```bash
-sudo apt install ./awesun-host_0.1.6_amd64.deb
+sudo apt install ./awesun-host_0.1.38_amd64.deb
 # For ARM64
-sudo apt install ./awesun-host_0.1.6_arm64.deb
+sudo apt install ./awesun-host_0.1.38_arm64.deb
 ```
 
 Use `dpkg --print-architecture` if you are unsure. APT resolves package dependencies, and the DEB configures the systemd service. Open **AweSun Remote Host** from the application menu to see the access code.
+
+**Fedora / RHEL / CentOS (RPM):**
+
+```bash
+sudo dnf install ./awesun-host-0.1.38-1.x86_64.rpm
+# For aarch64
+sudo dnf install ./awesun-host-0.1.38-1.aarch64.rpm
+```
+
+**Arch Linux:**
+
+```bash
+sudo pacman -U ./awesun-host-0.1.38-1-x86_64.pkg.tar.zst
+# For aarch64
+sudo pacman -U ./awesun-host-0.1.38-1-aarch64.pkg.tar.zst
+```
 
 For GNOME Wayland capture, choose **Whole machine** in **Settings**, then use **Grant** under **Wayland screen sharing** to select the physical display and allow remote input. **DRM/KMS** uses an active display output. If there is no usable display and you need a separate application session, choose **Xvfb application**.
 

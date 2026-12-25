@@ -12,19 +12,41 @@
 
 ### Windows
 
-把 x64 ZIP 解压到一个文件夹，然后运行 `awesun-rust.exe`。如果需要操作以管理员身份运行的程序，请在被控电脑上点 **Get permissions**，并通过 Windows 本地确认。被控端重启后重新连接。
+根据系统版本下载对应的免安装 ZIP，解压到一个文件夹后运行 `awesun-rust.exe`。
 
-### Debian 系 Linux
+- **Windows 10/11 x64：** 使用 x64 ZIP。如果需要操作以管理员身份运行的程序，请在被控电脑上点 **Get permissions**，并通过 Windows 本地确认。被控端重启后重新连接。
+- **Windows 7 SP1：** 根据系统架构使用 x64 或 x86 ZIP。安装包使用静态 CRT 和内置 GDI 渲染，无需 VC/UCRT 运行库、OpenGL 或 Mesa。不提供 WebView2/SMS 登录，保留账号密码登录和已有设备验证。
+- **Windows XP x86：** 使用 x86 ZIP。软件 H.264 使用静态 x264。不提供 WebView2/SMS 登录、音频、摄像头、硬件编码和安全桌面。
 
-在下载目录打开终端，运行与被控电脑架构对应的命令。
+### Linux
+
+下载与发行版和 CPU 架构对应的安装包。Linux 安装包需要 glibc 2.27 及以上。
+
+**Debian / Ubuntu（DEB）：** 在下载目录打开终端，运行与被控电脑架构对应的命令。
 
 ```bash
-sudo apt install ./awesun-host_0.1.6_amd64.deb
+sudo apt install ./awesun-host_0.1.38_amd64.deb
 # ARM64 使用这一条
-sudo apt install ./awesun-host_0.1.6_arm64.deb
+sudo apt install ./awesun-host_0.1.38_arm64.deb
 ```
 
 可以用 `dpkg --print-architecture` 查询系统架构。APT 会安装依赖，DEB 会配置 systemd 服务。安装后从应用菜单打开 **AweSun Remote Host** 查看访问码。
+
+**Fedora / RHEL / CentOS（RPM）：**
+
+```bash
+sudo dnf install ./awesun-host-0.1.38-1.x86_64.rpm
+# aarch64 使用这一条
+sudo dnf install ./awesun-host-0.1.38-1.aarch64.rpm
+```
+
+**Arch Linux：**
+
+```bash
+sudo pacman -U ./awesun-host-0.1.38-1-x86_64.pkg.tar.zst
+# aarch64 使用这一条
+sudo pacman -U ./awesun-host-0.1.38-1-aarch64.pkg.tar.zst
+```
 
 在 GNOME Wayland 上，进入 **Settings** 选择 **Whole machine**。在 **Wayland screen sharing** 点 **Grant**，选择物理屏并授权远程输入。**DRM/KMS** 使用当前有输出的显示器。如果没有可用的显示器，需要一个独立的应用会话，可以选 **Xvfb application**。
 
